@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savithru Dhulipala - Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --bg-color: #131520;
+      --text-color: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --accent-color: #8b5cf6;
+      --border-color: rgba(255, 255, 255, 0.08);
+    }
+
+    [data-theme="light"] {
+      --bg-color: #ffffff;
+      --text-color: #0f172a;
+      --text-secondary: #475569;
+      --accent-color: #4f46e5;
+      --border-color: rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Outfit', sans-serif;
+      padding: 2rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      transition: background-color 0.4s ease, color 0.4s ease;
+    }
+
+    .resume-container {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      color: var(--accent-color);
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-top: 0.2rem;
+    }
+
+    .contact-info {
+      text-align: right;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-info a {
+      color: var(--text-color);
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent-color);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.8rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 0.3rem;
+    }
+
+    .exp-item, .edu-item {
+      margin-bottom: 1rem;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .item-company {
+      font-style: italic;
+      color: var(--text-secondary);
+      margin-bottom: 0.4rem;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 0.3rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.8rem;
+    }
+
+    .skill-category strong {
+      color: var(--text-color);
+    }
+
+    .skill-category span {
+      color: var(--text-secondary);
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        padding: 0;
+      }
+      :root {
+        --bg-color: #ffffff !important;
+        --text-color: #000000 !important;
+        --text-secondary: #444444 !important;
+        --accent-color: #000000 !important;
+        --border-color: #444444 !important;
+      }
+      header {
+        border-bottom-color: #000000 !important;
+      }
+      h2 {
+        border-bottom-color: #000000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume-container">
+    <header>
+      <div>
+        <h1>Savithru Dhulipala</h1>
+        <div class="subtitle">Software Engineer & Full Stack Developer</div>
+      </div>
+      <div class="contact-info">
+        <div>Email: <a href="mailto:savithru.dhulipala@example.com">savithru.dhulipala@example.com</a></div>
+        <div>GitHub: <a href="https://github.com/Savithru1" target="_blank">github.com/Savithru1</a></div>
+        <div>LinkedIn: <a href="https://linkedin.com/in/Savithru1" target="_blank">linkedin.com/in/Savithru1</a></div>
+      </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section>
+      <h2>Summary</h2>
+      <p style="color: var(--text-secondary);">
+        Motivated and detail-oriented Software Engineer with experience in designing and building full stack web applications. Highly proficient in the MERN stack (MongoDB, Express, React, Node.js), JavaScript, and algorithmic problem-solving. Passionate about writing scalable, clean code and optimizing performance.
+      </p>
+    </section>
+
+    <!-- Work Experience / Projects -->
+    <section>
+      <h2>Experience</h2>
+      
+      <div class="exp-item">
+        <div class="item-header">
+          <span>Junior Full Stack Developer / Intern</span>
+          <span>2025 - Present</span>
+        </div>
+        <div class="item-company">TechInnovations Lab</div>
+        <ul>
+          <li>Developed and optimized RESTful APIs using Express.js and Node.js, reducing server response times by 15%.</li>
+          <li>Built reusable front-end React components, ensuring 100% responsiveness and accessibility across device layouts.</li>
+          <li>Integrated MongoDB database queries, indexing collections to speed up search operations.</li>
+          <li>Collaborated with product designers and senior engineers via Git workflows.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="item-header">
+          <span>Personal & Academic Projects</span>
+          <span>2024 - 2025</span>
+        </div>
+        <ul>
+          <li><strong>DevFlow:</strong> Created a full-featured Q&A portal with Next.js and MongoDB. Integrated OpenAI APIs to generate automated replies for unanswered developer queries.</li>
+          <li><strong>AlgoVis:</strong> Designed a graphical sorting and pathfinding visualizer using pure CSS animations and React state transitions, helping 100+ students grasp binary search and BFS/DFS.</li>
+          <li><strong>CryptPulse:</strong> Built a cryptocurrency data dashboard aggregating live REST api feeds from CoinGecko, incorporating interactive charting.js rendering.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+      <div class="edu-item">
+        <div class="item-header">
+          <span>B.S. in Computer Science</span>
+          <span>Expected 2027</span>
+        </div>
+        <div class="item-company">Global Technological University</div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <strong>Languages:</strong>
+          <span>JavaScript (ES6+), HTML5, CSS3, Python, SQL</span>
+        </div>
+        <div class="skill-category">
+          <strong>Frameworks & Libs:</strong>
+          <span>React.js, Next.js, Node.js, Express.js</span>
+        </div>
+        <div class="skill-category">
+          <strong>Databases:</strong>
+          <span>MongoDB, PostgreSQL</span>
+        </div>
+        <div class="skill-category">
+          <strong>Tools & DevOps:</strong>
+          <span>Git, GitHub, VS Code, Postman, Vercel</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // Synchronize theme with parent window
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'theme') {
+        document.documentElement.setAttribute('data-theme', e.newValue);
+      }
+    });
+    
+    // Set initial theme
+    const currentTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', currentTheme);
+
+    // Keep checking periodically if local storage changes on same-origin without storage event triggering (e.g. within iframe context changes)
+    setInterval(() => {
+      const activeTheme = localStorage.getItem('theme') || 'dark';
+      if (document.documentElement.getAttribute('data-theme') !== activeTheme) {
+        document.documentElement.setAttribute('data-theme', activeTheme);
+      }
+    }, 500);
+  </script>
+</body>
+</html>
