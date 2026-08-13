@@ -657,9 +657,6 @@ header.scrolled {
 .social-icon-btn.linkedin:hover {
   background-color: #0077b5;
 }
-.social-icon-btn.twitter:hover {
-  background-color: #1da1f2;
-}
 .social-icon-btn.email:hover {
   background: linear-gradient(135deg, #ea4335, #c5221f);
 }
@@ -775,4 +772,17 @@ footer a {
   .resume-preview-card {
     height: 380px;
   }
+}
+
+/* Scroll Reveal Transitions */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+              transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
 }
